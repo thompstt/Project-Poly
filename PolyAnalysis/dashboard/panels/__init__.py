@@ -1,0 +1,19 @@
+from PolyAnalysis.dashboard.panels.btc_price import render_panel as btc_price_panel, render_drill_down as btc_price_drill_down
+from PolyAnalysis.dashboard.panels.active_markets import render_panel as active_markets_panel, render_drill_down as active_markets_drill_down
+from PolyAnalysis.dashboard.panels.spread import render_panel as spread_panel, render_drill_down as spread_drill_down
+from PolyAnalysis.dashboard.panels.es_probability import render_panel as es_probability_panel, render_drill_down as es_probability_drill_down
+from PolyAnalysis.dashboard.panels.indicator_distance import render_panel as indicator_distance_panel, render_drill_down as indicator_distance_drill_down
+from PolyAnalysis.dashboard.panels.hist_volatility import render_panel as hist_volatility_panel, render_drill_down as hist_volatility_drill_down
+from PolyAnalysis.dashboard.panels.vol_adjusted_distance import render_panel as vol_adjusted_distance_panel, render_drill_down as vol_adjusted_distance_drill_down
+from PolyAnalysis.dashboard.panels.volume import render_panel as volume_panel, render_drill_down as volume_drill_down
+from PolyAnalysis.dashboard.panels.price_source import render_panel as price_source_panel, render_drill_down as price_source_drill_down
+from PolyAnalysis.dashboard.panels.alerts_feed import render_panel as alerts_feed_panel, render_drill_down as alerts_feed_drill_down
+from PolyAnalysis.dashboard.panels.collection_runs import render_panel as collection_runs_panel, render_drill_down as collection_runs_drill_down
+from PolyAnalysis.dashboard.panels.time_remaining import render_panel as time_remaining_panel, render_drill_down as time_remaining_drill_down
+from PolyAnalysis.dashboard.panels.probability_decay import render_panel as probability_decay_panel, render_drill_down as probability_decay_drill_down
+from PolyAnalysis.dashboard.panels.yes_ema import render_panel as yes_ema_panel, render_drill_down as yes_ema_drill_down
+from PolyAnalysis.dashboard.panels.btc_momentum import render_panel as btc_momentum_panel, render_drill_down as btc_momentum_drill_down
+from PolyAnalysis.dashboard.panels.up_under import render_panel as up_under_panel, render_drill_down as up_under_drill_down
+from PolyAnalysis.dashboard.panels import decision_signal
+from PolyAnalysis.dashboard.panels import summary_card
+
