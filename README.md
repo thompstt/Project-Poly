@@ -2,6 +2,8 @@
 
 Real-time Polymarket trading system — EV-Kelly decision engine, paper trading, and analytics dashboard.
 
+![Dashboard Preview](assets/dashboard-preview.png)
+
 ## What It Does
 
 Project Poly is a two-part system for analyzing and paper-trading Polymarket's BTC Up/Down prediction markets. It collects real-time BTC prices via Chainlink Data Streams, computes 10 technical indicators, runs a 6-stage EV-Kelly decision engine, and executes paper trades with full position lifecycle management.
